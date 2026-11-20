@@ -10,18 +10,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mauro Arnone | CV Interattivo</title>
-  <meta name="description" content="Curriculum interattivo di Mauro Arnone. Competenze: WordPress, PHP, JavaScript, CSS avanzato, Tailwind, HTML, Database (MySQL), AI Agents, RAG e Forecasting.">
+  <title>Mauro Arnone | AI Automation Specialist</title>
+  <meta name="description" content="Mauro Arnone — AI Automation Specialist. Agenti AI con tool calling, server MCP, RAG ed embeddings, workflow n8n/Make, LLM API e automazioni per WordPress/WooCommerce.">
   <link rel="canonical" href="https://immens95.github.io/MauroArnone/">
   <link rel="icon" href="https://avatars.githubusercontent.com/u/129175879?v=4">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mauro Arnone | CV Interattivo">
-  <meta property="og:description" content="Competenze dimostrate: WordPress, PHP, JavaScript, CSS avanzato, Tailwind, HTML, Database, Agenti AI, RAG e analisi predittiva.">
+  <meta property="og:title" content="Mauro Arnone | AI Automation Specialist">
+  <meta property="og:description" content="Agenti AI con tool calling, server MCP, RAG ed embeddings, workflow n8n/Make e automazioni end-to-end per WordPress/WooCommerce.">
   <meta property="og:url" content="https://immens95.github.io/MauroArnone/">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/129175879?v=4">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mauro Arnone | CV Interattivo">
-  <meta name="twitter:description" content="Portfolio e CV con focus su WordPress, PHP, JS, CSS, Tailwind, HTML, Database, AI Agents e RAG.">
+  <meta name="twitter:title" content="Mauro Arnone | AI Automation Specialist">
+  <meta name="twitter:description" content="AI Automation Specialist: agenti AI, MCP, RAG, workflow n8n/Make e automazioni per WordPress/WooCommerce.">
   <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/129175879?v=4">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -75,16 +75,23 @@
     "@type": "Person",
     "name": "Mauro Arnone",
     "email": "mailto:mauro.arnone.ma@gmail.com",
-    "jobTitle": "Web Developer",
+    "jobTitle": "AI Automation Specialist",
+    "description": "AI Automation Specialist: agenti AI con tool calling, server MCP, RAG ed embeddings, workflow n8n/Make e automazioni per WordPress/WooCommerce.",
     "knowsAbout": [
-      "WordPress",
-      "PHP",
-      "JavaScript",
       "AI Agents",
-      "RAG Systems",
-      "Forecasting",
+      "Model Context Protocol",
+      "Tool Calling",
+      "Retrieval-Augmented Generation",
+      "Embeddings",
+      "LLM APIs",
       "Prompt Engineering",
-      "Model Context Protocol"
+      "n8n",
+      "Make",
+      "Forecasting",
+      "WordPress",
+      "WooCommerce",
+      "PHP",
+      "JavaScript"
     ],
     "url": "https://immens95.github.io/MauroArnone/",
     "sameAs": [
@@ -112,6 +119,11 @@
     html.cv-mode #cv-sheet { display: block !important; }
     /* Nasconde le istruzioni in modalità CV */
     html.cv-mode #cv-controls details { display: none !important; }
+
+    /* Su schermo lascia spazio alla navbar sticky, senza alterare la stampa */
+    @media screen {
+      html.cv-mode #cv-sheet { margin-top: 56px !important; scroll-margin-top: 84px !important; }
+    }
 
     /* Disabilita transizioni/animazioni per massime performance in modalità CV */
     html.cv-mode *, html.cv-mode ::before, html.cv-mode ::after {
@@ -264,7 +276,7 @@
     <div id="hero-card" class="max-w-5xl mx-auto px-6 text-center will-change-transform">
 <img id="hero-photo" src="https://avatars.githubusercontent.com/u/129175879?v=4" alt="Foto profilo di Mauro Arnone" class="mx-auto rounded-full w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 border-4 border-white shadow-md animate-float will-change-transform select-none" decoding="async" data-i18n-alt="alt_profile_photo" data-depth="3">
       <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4" data-depth="2">Mauro Arnone</h1>
-      <p class="text-base sm:text-lg mt-2 opacity-90" data-i18n="hero_tagline" data-depth="1.5">Web Developer • WordPress • PHP • JavaScript • AI & Automation</p>
+      <p class="text-base sm:text-lg mt-2 opacity-90" data-i18n="hero_tagline" data-depth="1.5">AI Automation Specialist • Agenti AI • MCP • Workflow LLM</p>
 <div class="mt-6 flex flex-wrap items-center justify-center gap-2" data-depth="1.2">
 <a href="mailto:mauro.arnone.ma@gmail.com" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-white text-brand rounded-lg shadow hover:bg-gray-200 transition select-none" data-i18n="cta_contact">Contattami</a>
 <a href="https://www.linkedin.com/in/mauro-arnone/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-white text-brand rounded-lg shadow hover:bg-gray-200 transition select-none" data-i18n="cta_linkedin">LinkedIn</a>
@@ -300,10 +312,10 @@
   <section id="chi-sono" class="max-w-5xl mx-auto py-10 px-6 bg-white/70 backdrop-blur rounded-2xl shadow opacity-0 translate-y-6 transition-all duration-700 dark:bg-gray-800/70 dark:text-gray-100" data-reveal>
     <h2 class="text-2xl font-bold mb-4 transition-colors hover:text-brand hover:underline decoration-2 underline-offset-4" data-i18n="about_title">Chi sono</h2>
     <p class="text-lg leading-relaxed" data-i18n="about_intro">
-      Sono uno sviluppatore web con esperienza in WordPress, PHP, JavaScript e automazioni AI.
-      Unisco competenza tecnica e visione strategica per trasformare idee in strumenti concreti, scalabili e orientati ai risultati. 
-      Questo progetto, realizzato con HTML, Tailwind e GitHub Pages, presenta competenze, esperienze e progetti in modo semplice, moderno e d’impatto, 
-      offrendo una panoramica chiara, elegante e immediata del mio percorso professionale e delle mie capacità.
+      Progetto automazioni AI end-to-end: agenti con tool calling, server MCP, pipeline RAG e workflow n8n che collegano
+      LLM, API e sistemi reali. Vengo dallo sviluppo WordPress/PHP, quindi porto l’AI dentro prodotti in produzione,
+      non in demo isolate. Founder di Studio Immens: plugin AI distribuiti su WordPress.org, con architettura, sicurezza
+      e manutenzione a mio carico.
     </p>
   </section>
 
@@ -315,7 +327,7 @@
         <img src="https://avatars.githubusercontent.com/u/129175879?v=4" class="w-20 h-20 rounded-full object-cover border-2 border-gray-200 dark:border-gray-700" decoding="async" data-i18n-alt="cv_profile_photo_alt" alt="Foto profilo">
         <div>
           <h1 class="text-3xl font-bold">Mauro Arnone</h1>
-          <p class="text-base text-gray-600 dark:text-gray-300" data-i18n="cv_role">Web Developer — WordPress, PHP, JavaScript, AI &amp; Automazioni</p>
+          <p class="text-base text-gray-600 dark:text-gray-300" data-i18n="cv_role">AI Automation Specialist — Agenti AI, MCP e workflow LLM</p>
         </div>
       </div>
       <div id="cv-controls" class="flex flex-col items-end gap-2 print:hidden pdf-exclude">
@@ -345,6 +357,7 @@
         <div>
           <h2 class="text-lg font-semibold mb-2" data-i18n="cv_contacts_title">Contatti</h2>
           <ul class="text-sm space-y-1">
+            <li><span data-i18n="cv_location">Italia — Disponibile in remoto</span></li>
             <li><span data-i18n="cv_email_label">Email</span>: <a href="mailto:mauro.arnone.ma@gmail.com" class="text-brand">mauro.arnone.ma@gmail.com</a></li>
             <li><span data-i18n="cv_github_label">GitHub</span>: <a href="https://github.com/Immens95" class="text-brand" target="_blank" rel="noopener noreferrer">github.com/Immens95</a></li>
             <li><span data-i18n="cv_linkedin_label">LinkedIn</span>: <a href="https://www.linkedin.com/in/mauro-arnone/" class="text-brand" target="_blank" rel="noopener noreferrer">mauro-arnone</a></li>
@@ -373,47 +386,49 @@
         <section>
           <h2 class="text-lg font-semibold mb-2" data-i18n="cv_intro_title">Chi sono</h2>
           <p class="text-sm leading-relaxed" data-i18n="cv_intro_text">
-            Sviluppatore web con focus su WordPress, PHP, JavaScript e automazioni AI.
-            Unisco competenze tecniche e cura dell’esperienza utente per realizzare soluzioni scalabili e orientate ai risultati.
+            AI Automation Specialist con base da sviluppatore WordPress/PHP. Progetto agenti, server MCP, pipeline RAG
+            e workflow LLM; curo architettura, deploy e sicurezza fino alla produzione.
           </p>
         </section>
 
         <section>
           <h2 class="text-lg font-semibold mb-2" data-i18n="cv_skills_title">Competenze Tecniche</h2>
           <ul class="text-sm grid grid-cols-2 gap-y-1 gap-x-4">
-            <li><span data-i18n="cv_skill_php">PHP</span></li>
-            <li><span data-i18n="cv_skill_js">JavaScript</span></li>
-            <li><span data-i18n="cv_skill_html5">HTML5</span></li>
-            <li><span data-i18n="cv_skill_css_tailwind">CSS3/Tailwind</span></li>
-            <li><span data-i18n="cv_skill_wp_woo">WordPress/WooCommerce</span></li>
-            <li><span data-i18n="cv_skill_jquery">jQuery</span></li>
-            <li><span data-i18n="cv_skill_rest_api">REST API</span></li>
-            <li><span data-i18n="cv_skill_mysql">MySQL</span></li>
-            <li><span data-i18n="cv_skill_git_github">Git/GitHub</span></li>
-            <li><span data-i18n="cv_skill_docker">Docker</span></li>
-            <li><span data-i18n="cv_skill_ci_cd">CI/CD</span></li>
-            <li><span data-i18n="cv_skill_mcp_ai">Integrazioni AI &amp; MCP</span></li>
-            <li><span data-i18n="cv_skill_ai_agents">Agenti AI</span></li>
-            <li><span data-i18n="cv_skill_rag">Sistemi RAG</span></li>
+            <li><span data-i18n="cv_skill_ai_agents">Agenti AI &amp; tool calling</span></li>
+            <li><span data-i18n="cv_skill_mcp_ai">Server MCP</span></li>
+            <li><span data-i18n="cv_skill_llm_api">LLM API multi-provider</span></li>
+            <li><span data-i18n="cv_skill_rag">RAG &amp; embeddings</span></li>
             <li><span data-i18n="cv_skill_prompt">Prompt Engineering</span></li>
-            <li><span data-i18n="cv_skill_llm_api">LLM API (multi-provider)</span></li>
-            <li><span data-i18n="cv_skill_forecasting">Forecasting &amp; Analisi Predittiva</span></li>
+            <li><span data-i18n="cv_skill_n8n">n8n / Make</span></li>
+            <li><span data-i18n="cv_skill_php">PHP</span></li>
+            <li><span data-i18n="cv_skill_wp_woo">WordPress / WooCommerce</span></li>
+            <li><span data-i18n="cv_skill_rest_api">REST API</span></li>
+            <li><span data-i18n="cv_skill_mysql">MySQL / PostgreSQL</span></li>
+            <li><span data-i18n="cv_skill_js">JavaScript (ES6+)</span></li>
+            <li><span data-i18n="cv_skill_frontend">HTML5 / CSS3 / Tailwind</span></li>
+            <li><span data-i18n="cv_skill_docker">Docker</span></li>
+            <li><span data-i18n="cv_skill_git_github">Git / GitHub</span></li>
+            <li><span data-i18n="cv_skill_ci_cd">CI/CD</span></li>
+            <li><span data-i18n="cv_skill_linux">Linux (Ubuntu/Debian)</span></li>
+            <li><span data-i18n="cv_skill_nginx">Nginx / Apache</span></li>
+            <li><span data-i18n="cv_skill_python_basic">Python (basi)</span></li>
+            <li><span data-i18n="cv_skill_forecasting">Forecasting &amp; serie temporali</span></li>
             <li><span data-i18n="cv_skill_caprover">Deploy &amp; PaaS (CapRover)</span></li>
-            <li><span data-i18n="cv_skill_plugin_saas">Plugin SaaS &amp; Licensing</span></li>
-            <li><span data-i18n="cv_skill_web_perf">Performance Web</span></li>
+            <li><span data-i18n="cv_skill_web_perf">Performance web</span></li>
           </ul>
         </section>
 
         <section>
           <h2 class="text-lg font-semibold mb-2" data-i18n="cv_projects_title">Progetti Rilevanti</h2>
           <ul class="text-sm space-y-1">
-            <li><a href="https://github.com/Studio-Immens/immens-mcp-fortress" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item1">Plugin MCP Fortress per WordPress (AI)</a></li>
-            <li><a href="https://github.com/Studio-Immens/studio-immens-quick-order" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item2">Plugin "Quick Order" per WooCommerce</a></li>
-            <li><a href="https://github.com/Studio-Immens/si-wooprint-receipts" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item3">Plugin "ReceiptJet" — ricevute digitali</a></li>
-            <li><a href="https://github.com/Studio-Immens/AI-Command-Center" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item4">Plugin "AI Command Center" per WordPress</a></li>
-            <li><a href="https://github.com/Studio-Immens/si-fast-product-importer" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item5">Plugin "Flash Products" importer per WooCommerce</a></li>
-            <li><a href="https://github.com/Studio-Immens/studio-immens-css-classes" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item6">Plugin CSS classes per WordPress</a></li>
-            <li><a href="https://github.com/Studio-Immens/docs" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item7">Documentazione plugin su GitHub Pages</a></li>
+            <li><a href="https://github.com/Studio-Immens/immens-mcp-fortress" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item1">Immens MCP Fortress — server MCP per WordPress (WordPress.org)</a></li>
+            <li><a href="https://github.com/Studio-Immens/immens-forecast" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item2">Immens Forecast — forecasting per WooCommerce</a></li>
+            <li><a href="https://github.com/Studio-Immens/AI-Command-Center" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item3">AI Command Center — orchestrazione agenti e prompt</a></li>
+            <li><a href="https://github.com/Studio-Immens/studio-immens-quick-order" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item4">Studio Immens Quick Order — ordini rapidi WooCommerce</a></li>
+            <li><a href="https://github.com/Studio-Immens/receiptjet" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item5">ReceiptJet — ricevute e scontrini digitali</a></li>
+            <li><a href="https://github.com/Studio-Immens/si-fast-product-importer" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item6">Flash Products — import massivo prodotti</a></li>
+            <li><a href="https://github.com/Studio-Immens/studio-immens-css-classes" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item7">CSS Classes — gestione classi per Gutenberg</a></li>
+            <li><a href="https://github.com/Studio-Immens/docs" target="_blank" rel="noopener noreferrer" class="text-brand hover:underline" data-i18n="cv_project_item8">Documentazione plugin su GitHub Pages</a></li>
           </ul>
         </section>
 
@@ -544,6 +559,61 @@
     </ul>
   </section>
 
+
+  <!-- AI & Agenti -->
+  <section id="ai" data-category="ai" class="max-w-5xl mx-auto my-8 p-8 bg-gradient-to-br from-slate-50/50 to-indigo-50/50 rounded-2xl shadow opacity-0 translate-y-6 transition-all duration-700 dark:bg-none dark:bg-gray-900/50 dark:text-gray-100" data-reveal>
+    <h2 class="text-2xl font-bold mb-4 motion-safe:animate-reveal-up transition-colors transition-transform transform-gpu hover:text-brand hover:underline decoration-2 underline-offset-4 hover:scale-105" data-i18n="ai_title">AI &amp; Automazioni</h2>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0s">
+        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:rotate-1">
+          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+          <span data-i18n="ai_agents_title">Agenti AI &amp; tool calling</span>
+        </h3>
+        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_agents_desc">Agenti autonomi con tool use e azioni controllate: orchestrazione multi-step, server MCP e integrazione nei flussi operativi reali (Immens MCP Fortress).</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.06s">
+        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:-translate-y-0.5">
+          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l9 4-9 4-9-4 9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg>
+          <span data-i18n="ai_rag_title">RAG &amp; embeddings</span>
+        </h3>
+        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_rag_desc">Pipeline di retrieval-augmented generation: chunking, embeddings, ricerca vettoriale e risposte ancorate a fonti affidabili.</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.12s">
+        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:translate-x-0.5">
+          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/></svg>
+          <span data-i18n="ai_llm_title">LLM API &amp; Prompt Engineering</span>
+        </h3>
+        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_llm_desc">Integrazione di modelli via API multi-provider (OpenAI, Anthropic, DeepSeek, Gemini), prompt design, structured output e fallback tra modelli.</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.18s">
+        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:skew-x-1">
+          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+          <span data-i18n="ai_forecast_title">Forecasting &amp; serie temporali</span>
+        </h3>
+        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_forecast_desc">Modelli previsionali su serie temporali applicati al business: domanda, KPI e churn, con dashboard Chart.js (Immens Forecast).</p>
+      </div>
+      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100 sm:col-span-2" data-reveal data-delay="0.24s">
+        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:rotate-1">
+          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg>
+          <span data-i18n="ai_automation_title">Workflow n8n/Make end-to-end</span>
+        </h3>
+        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_automation_desc">Automazioni che collegano LLM, API e WordPress/WooCommerce: passaggi ripetitivi delegati, report e controllo umano sui punti critici.</p>
+      </div>
+    </div>
+    <!-- Esempio: agente con contesto RAG e tool calling -->
+    <div class="mt-4 p-4 rounded-xl bg-white/80 shadow dark:bg-gray-800/80">
+      <h3 class="font-semibold mb-2" data-i18n="ai_example_title">Esempio: ciclo di un agente con contesto RAG (pseudocodice)</h3>
+      <p class="text-sm text-gray-700 dark:text-gray-300 mb-2" data-i18n="ai_example_desc">Retrieval su knowledge base, contesto nel prompt e tool calling controllato con audit log.</p>
+      <pre class="text-xs p-3 rounded bg-gray-100 dark:bg-gray-900 overflow-auto"><code># Agente AI: contesto RAG + tool calling (pseudocodice)
+contesto = rag.search(domanda, top_k=5)        # chunking + embeddings + vector search
+esito = llm.chat(system_prompt + contesto,     # LLM via API multi-provider
+                 tools=[search_docs, query_db, run_forecast])
+while esito.tool_calls:                        # azioni controllate + audit log
+    esito = llm.chat(esito.messages, tools=[search_docs, query_db, run_forecast])
+return esito.content
+</code></pre>
+    </div>
+  </section>
 
   <!-- Sezioni dedicate -->
 <section id="wordpress" data-category="cms backend" class="max-w-5xl mx-auto my-8 p-8 bg-gradient-to-br from-blue-50/50 to-teal-50/50 rounded-2xl shadow opacity-0 translate-y-6 transition-all duration-700 dark:bg-none dark:bg-gray-900/50 dark:text-gray-100" data-reveal>
@@ -1154,64 +1224,7 @@
     </div>
   </section>
 
-  <!-- AI & Agenti -->
-  <section id="ai" data-category="ai" class="max-w-5xl mx-auto my-8 p-8 bg-gradient-to-br from-slate-50/50 to-indigo-50/50 rounded-2xl shadow opacity-0 translate-y-6 transition-all duration-700 dark:bg-none dark:bg-gray-900/50 dark:text-gray-100" data-reveal>
-    <h2 class="text-2xl font-bold mb-4 motion-safe:animate-reveal-up transition-colors transition-transform transform-gpu hover:text-brand hover:underline decoration-2 underline-offset-4 hover:scale-105" data-i18n="ai_title">🤖 AI &amp; Agenti</h2>
-    <div class="grid sm:grid-cols-2 gap-6">
-      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0s">
-        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:rotate-1">
-          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
-          <span data-i18n="ai_agents_title">Agenti AI &amp; Orchestrazione</span>
-        </h3>
-        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_agents_desc">Agenti autonomi con tool use e azioni controllate: orchestrazione multi-step, server MCP e integrazione nei flussi di lavoro (MCP Fortress, AI Command Center).</p>
-      </div>
-      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.06s">
-        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:-translate-y-0.5">
-          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l9 4-9 4-9-4 9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg>
-          <span data-i18n="ai_rag_title">Sistemi RAG</span>
-        </h3>
-        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_rag_desc">Pipeline di retrieval-augmented generation: chunking dei documenti, embeddings, ricerca vettoriale e risposte ancorate a fonti affidabili.</p>
-      </div>
-      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.12s">
-        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:translate-x-0.5">
-          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/></svg>
-          <span data-i18n="ai_llm_title">LLM &amp; Prompt Engineering</span>
-        </h3>
-        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_llm_desc">Integrazione di modelli via API multi-provider (OpenAI, Anthropic, DeepSeek, Gemini), prompt design, structured output e fallback tra modelli.</p>
-      </div>
-      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.18s">
-        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:skew-x-1">
-          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
-          <span data-i18n="ai_forecast_title">Forecasting &amp; Analisi Predittiva</span>
-        </h3>
-        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_forecast_desc">Modelli previsionali su serie temporali applicati al business: lead scoring, previsione di KPI, domanda e churn.</p>
-      </div>
-      <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100 sm:col-span-2" data-reveal data-delay="0.24s">
-        <h3 class="text-xl font-semibold flex items-center gap-2 text-brand transition-transform transform-gpu hover:rotate-1">
-          <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg>
-          <span data-i18n="ai_automation_title">Automazioni AI end-to-end</span>
-        </h3>
-        <p class="mt-2 text-gray-700 dark:text-gray-300" data-i18n="ai_automation_desc">Agenti per monitoraggio, aggiornamenti e migrazioni in produzione: attività ricorrenti delegate all’AI con report e controllo umano sui passaggi critici.</p>
-      </div>
-    </div>
-    <!-- Esempio: agente con contesto RAG e tool calling -->
-    <div class="mt-4 p-4 rounded-xl bg-white/80 shadow dark:bg-gray-800/80">
-      <h3 class="font-semibold mb-2" data-i18n="ai_example_title">Esempio: agente AI con contesto RAG</h3>
-      <p class="text-sm text-gray-700 dark:text-gray-300 mb-2" data-i18n="ai_example_desc">Ciclo essenziale di un agente: retrieval su knowledge base, contesto nel prompt e tool calling controllato.</p>
-      <pre class="text-xs p-3 rounded bg-gray-100 dark:bg-gray-900 overflow-auto"><code># Agente AI: contesto RAG + tool calling
-def rispondi(domanda):
-    contesto = rag.search(domanda, top_k=5)      # chunking + embeddings + vector search
-    esito = llm.chat([                           # LLM via API multi-provider
-        {"role": "system", "content": system_prompt},
-        {"role": "user", "content": domanda},
-        {"role": "context", "content": contesto},
-    ], tools=[search_docs, query_db, run_forecast])
-    while esito.tool_calls:                      # azioni controllate con log
-        esito = llm.chat(esito.messages, tools=[search_docs, query_db, run_forecast])
-    return esito.content
-</code></pre>
-    </div>
-  </section>
+
 
 
 
@@ -1236,30 +1249,31 @@ def rispondi(domanda):
         <div class="flex flex-wrap gap-2 mb-3">
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">PHP</span>
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">WooCommerce</span>
+          <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">AI</span>
         </div>
-        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:rotate-1">Studio Immens Quick Order</h3>
-        <p class="mt-2 dark:text-gray-300" data-i18n="proj_quick_order_desc">Ordini rapidi per WooCommerce: checkout velocizzato e gestione ordini semplificata, pensato per ristoranti e locali.</p>
-        <a href="https://github.com/Studio-Immens/studio-immens-quick-order" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
+        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:rotate-1">Immens Forecast</h3>
+        <p class="mt-2 dark:text-gray-300" data-i18n="proj_forecast_desc">Previsioni su serie temporali per il business: domanda, KPI e churn, con dashboard interattive.</p>
+        <a href="https://github.com/Studio-Immens/immens-forecast" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
       </div>
 
       <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.12s">
         <div class="flex flex-wrap gap-2 mb-3">
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">PHP</span>
-          <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">WooCommerce</span>
+          <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">AI</span>
         </div>
-        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:-skew-y-1">ReceiptJet</h3>
-        <p class="mt-2 dark:text-gray-300" data-i18n="proj_receiptjet_desc">Ricevute e scontrini digitali integrati con WooCommerce: invio automatico via email e gestione documenti.</p>
-        <a href="https://github.com/Studio-Immens/receiptjet" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
+        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:rotate-1">AI Command Center</h3>
+        <p class="mt-2 dark:text-gray-300" data-i18n="proj_ai_cc_desc">Centro di controllo per automazioni AI: orchestrazione di agenti, prompt e flussi direttamente da WordPress.</p>
+        <a href="https://github.com/Studio-Immens/AI-Command-Center" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
       </div>
 
       <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.18s">
         <div class="flex flex-wrap gap-2 mb-3">
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">PHP</span>
-          <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">AI</span>
+          <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">WooCommerce</span>
         </div>
-        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:translate-y-0.5">AI Command Center</h3>
-        <p class="mt-2 dark:text-gray-300" data-i18n="proj_ai_cc_desc">Centro di controllo per automazioni AI: orchestrazione di agenti, prompt e flussi direttamente da WordPress.</p>
-        <a href="https://github.com/Studio-Immens/AI-Command-Center" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
+        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:rotate-1">Studio Immens Quick Order</h3>
+        <p class="mt-2 dark:text-gray-300" data-i18n="proj_quick_order_desc">Ordini rapidi per WooCommerce: checkout velocizzato e gestione ordini semplificata, pensato per ristoranti e locali.</p>
+        <a href="https://github.com/Studio-Immens/studio-immens-quick-order" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
       </div>
 
       <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.24s">
@@ -1267,12 +1281,22 @@ def rispondi(domanda):
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">PHP</span>
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">WooCommerce</span>
         </div>
-        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:-translate-y-0.5">SI Fast Product Importer</h3>
+        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:rotate-1">ReceiptJet</h3>
+        <p class="mt-2 dark:text-gray-300" data-i18n="proj_receiptjet_desc">Ricevute e scontrini digitali integrati con WooCommerce: invio automatico via email e gestione documenti.</p>
+        <a href="https://github.com/Studio-Immens/receiptjet" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
+      </div>
+
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.30s">
+        <div class="flex flex-wrap gap-2 mb-3">
+          <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">PHP</span>
+          <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">WooCommerce</span>
+        </div>
+        <h3 class="text-xl font-semibold transition-transform transform-gpu hover:rotate-1">SI Fast Product Importer</h3>
         <p class="mt-2 dark:text-gray-300" data-i18n="proj_importer_desc">"Flash Products": importazione massiva e veloce di prodotti WooCommerce con mapping avanzato e anteprime.</p>
         <a href="https://github.com/Studio-Immens/si-fast-product-importer" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
       </div>
 
-      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.30s">
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.36s">
         <div class="flex flex-wrap gap-2 mb-3">
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">PHP</span>
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">WordPress</span>
@@ -1282,7 +1306,7 @@ def rispondi(domanda):
         <a href="https://github.com/Studio-Immens/studio-immens-css-classes" class="text-blue-600 font-semibold hover:underline" data-i18n="projects_repo_link">Vai al repo</a>
       </div>
 
-      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100 sm:col-span-2" data-reveal data-delay="0.36s">
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition dark:bg-gray-800 dark:text-gray-100" data-reveal data-delay="0.42s">
         <div class="flex flex-wrap gap-2 mb-3">
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">HTML</span>
           <span class="px-2 py-0.5 rounded-full bg-brand/10 text-brand text-xs font-medium">Docs</span>
@@ -2078,7 +2102,7 @@ def rispondi(domanda):
       };
       // Estensione dizionario per UI
       Object.assign(T.it, {
-        doc_title: 'Mauro Arnone | CV Interattivo',
+        doc_title: 'Mauro Arnone | AI Automation Specialist',
         nav_about: 'Chi sono',
         nav_wordpress: 'WordPress',
         nav_php: 'PHP',
@@ -2102,12 +2126,12 @@ def rispondi(domanda):
         menu_button_text: 'Menu',
         alt_logo: 'Logo',
         alt_profile_photo: 'Foto profilo di Mauro Arnone',
-        hero_tagline: 'Web Developer • WordPress • PHP • JavaScript • AI & Automation',
+        hero_tagline: 'AI Automation Specialist • Agenti AI • MCP • Workflow LLM',
         cta_contact: 'Contattami',
         cta_linkedin: 'LinkedIn',
         cta_github: 'GitHub',
         about_title: 'Chi sono',
-        about_intro: 'Sono uno sviluppatore web con esperienza in WordPress, PHP, JavaScript e automazioni AI. Unisco competenza tecnica e visione strategica per trasformare idee in strumenti concreti, scalabili e orientati ai risultati. Questo progetto, realizzato con HTML, Tailwind e GitHub Pages, presenta competenze, esperienze e progetti in modo semplice, moderno e d’impatto, offrendo una panoramica chiara, elegante e immediata del mio percorso professionale e delle mie capacità.',
+        about_intro: 'Progetto automazioni AI end-to-end: agenti con tool calling, server MCP, pipeline RAG e workflow n8n che collegano LLM, API e sistemi reali. Vengo dallo sviluppo WordPress/PHP, quindi porto l’AI dentro prodotti in produzione, non in demo isolate. Founder di Studio Immens: plugin AI distribuiti su WordPress.org, con architettura, sicurezza e manutenzione a mio carico.',
         skills_wordpress: 'WordPress',
         skills_photoshop: 'Photoshop',
         skills_canva: 'Canva',
@@ -2358,6 +2382,7 @@ def rispondi(domanda):
         projects_title: 'Esperienze & Progetti',
         projects_studio_desc: 'Plugin e strumenti open source sviluppati per Studio Immens: WordPress, WooCommerce e automazioni AI.',
         proj_mcp_desc: 'Server MCP integrato in WordPress: agenti AI possono interrogare e gestire il sito in modo sicuro e controllato.',
+        proj_forecast_desc: 'Previsioni su serie temporali per il business: domanda, KPI e churn, con dashboard interattive.',
         proj_quick_order_desc: 'Ordini rapidi per WooCommerce: checkout velocizzato e gestione ordini semplificata, pensato per ristoranti e locali.',
         proj_receiptjet_desc: 'Ricevute e scontrini digitali integrati con WooCommerce: invio automatico via email e gestione documenti.',
         proj_ai_cc_desc: 'Centro di controllo per automazioni AI: orchestrazione di agenti, prompt e flussi direttamente da WordPress.',
@@ -2365,6 +2390,9 @@ def rispondi(domanda):
         proj_docs_desc: 'Documentazione tecnica completa dei plugin: guide, changelog e reference pubblicate su GitHub Pages.',
         projects_cssclasses_desc: "Plugin pubblicato su wordpress.org per creare rapidamente classi CSS e aggiungerle ai blocchi dell'editor di WordPress con un clic e con anteprima in tempo reale.",
         projects_repo_link: 'Vai al repo',
+        lang_label: 'Lingua',
+        gsap_demo_spin: 'Ruota',
+        gsap_demo_bounce: 'Rimbalza',
         skills_mcp_ai: 'Integrazioni AI & MCP',
         skills_caprover: 'Deploy & PaaS (CapRover)',
         skills_plugin_saas: 'Plugin SaaS & Licensing',
@@ -2381,27 +2409,28 @@ def rispondi(domanda):
         skills_ai_forecasting: 'Modelli di Forecasting',
         skills_ai_predictive: 'Analisi Predittiva & Scoring',
         skills_ai_automations: 'Automazioni AI (workflow)',
-        ai_title: '🤖 AI & Agenti',
-        ai_agents_title: 'Agenti AI & Orchestrazione',
-        ai_agents_desc: 'Agenti autonomi con tool use e azioni controllate: orchestrazione multi-step, server MCP e integrazione nei flussi di lavoro (MCP Fortress, AI Command Center).',
-        ai_rag_title: 'Sistemi RAG',
-        ai_rag_desc: 'Pipeline di retrieval-augmented generation: chunking dei documenti, embeddings, ricerca vettoriale e risposte ancorate a fonti affidabili.',
-        ai_llm_title: 'LLM & Prompt Engineering',
-        ai_llm_desc: 'Integrazione di modelli via API multi-provider (OpenAI, Anthropic, DeepSeek, Gemini), prompt design, structured output e fallback tra modelli.',
-        ai_forecast_title: 'Forecasting & Analisi Predittiva',
-        ai_forecast_desc: 'Modelli previsionali su serie temporali applicati al business: lead scoring, previsione di KPI, domanda e churn.',
-        ai_automation_title: 'Automazioni AI end-to-end',
-        ai_automation_desc: 'Agenti per monitoraggio, aggiornamenti e migrazioni in produzione: attività ricorrenti delegate all’AI con report e controllo umano sui passaggi critici.',
-        ai_example_title: 'Esempio: agente AI con contesto RAG',
-        ai_example_desc: 'Ciclo essenziale di un agente: retrieval su knowledge base, contesto nel prompt e tool calling controllato.'
+        ai_title: 'AI & Automazioni',
+        ai_agents_title: 'Agenti AI & tool calling',
+        ai_agents_desc: 'Agenti autonomi con tool use e azioni controllate: orchestrazione multi-step, server MCP e integrazione nei flussi operativi reali (Immens MCP Fortress).',
+        ai_rag_title: 'RAG & embeddings',
+        ai_rag_desc: 'Pipeline di retrieval-augmented generation: chunking, embeddings, ricerca vettoriale e risposte ancorate a fonti affidabili.',
+        ai_llm_title: 'LLM API & Prompt Engineering',
+        ai_llm_desc: 'Integrazione multi-provider (OpenAI, Anthropic, DeepSeek, Gemini), prompt design, structured output e fallback tra modelli.',
+        ai_forecast_title: 'Forecasting & serie temporali',
+        ai_forecast_desc: 'Modelli previsionali su serie temporali applicati al business: domanda, KPI e churn, con dashboard Chart.js (Immens Forecast).',
+        ai_automation_title: 'Workflow n8n/Make end-to-end',
+        ai_automation_desc: 'Automazioni che collegano LLM, API e WordPress/WooCommerce: passaggi ripetitivi delegati, report e controllo umano sui punti critici.',
+        ai_example_title: 'Esempio: ciclo di un agente con contesto RAG (pseudocodice)',
+        ai_example_desc: 'Retrieval su knowledge base, contesto nel prompt e tool calling controllato con audit log.'
       });
       // Estensione: chiavi localizzazione per Modalità CV
       Object.assign(T.it, {
         cv_button_text: 'Modalità CV (PDF)',
         aria_cv_toggle: 'Attiva modalità CV',
         cv_title: 'Curriculum Vitae',
-        cv_role: 'Web Developer — WordPress, PHP, JavaScript, AI & Automazioni',
+        cv_role: 'AI Automation Specialist — Agenti AI, MCP e workflow LLM',
         cv_contacts_title: 'Contatti',
+        cv_location: 'Italia — Disponibile in remoto',
         cv_email_label: 'Email',
         cv_linkedin_label: 'LinkedIn',
         cv_github_label: 'GitHub',
@@ -2414,7 +2443,7 @@ def rispondi(domanda):
         cv_soft_item2: 'Collaborazione',
         cv_soft_item3: 'Apprendimento Rapido',
         cv_intro_title: 'Chi sono',
-        cv_intro_text: 'Sviluppatore web con focus su WordPress, PHP, JavaScript e automazioni AI. Unisco competenze tecniche e cura dell’esperienza utente per realizzare soluzioni scalabili e orientate ai risultati.',
+        cv_intro_text: 'AI Automation Specialist con base da sviluppatore WordPress/PHP. Progetto agenti, server MCP, pipeline RAG e workflow LLM; curo architettura, deploy e sicurezza fino alla produzione.',
         cv_skills_title: 'Competenze Tecniche',
         cv_projects_title: 'Progetti Rilevanti',
         cv_education_title: 'Formazione',
@@ -2440,34 +2469,36 @@ def rispondi(domanda):
         cv_ed_item3: 'Corsi intensivi: C++, OOP, Python, PHP, JavaScript, jQuery, WordPress (Udemy/YouTube)',
         cv_ed_item4: 'Auto‑formazione continua: best‑practice web, sicurezza, performance, UX',
         // CV - progetti
-        cv_project_item1: 'Plugin MCP Fortress per WordPress (AI)',
-        cv_project_item2: 'Plugin "Quick Order" per WooCommerce',
-        cv_project_item3: 'Plugin "ReceiptJet" — ricevute digitali',
-        cv_project_item4: 'Plugin "AI Command Center" per WordPress',
-        cv_project_item5: 'Plugin "Flash Products" importer per WooCommerce',
-        cv_project_item6: 'Plugin CSS classes per WordPress',
-        cv_project_item7: 'Documentazione plugin su GitHub Pages',
+        cv_project_item1: 'Immens MCP Fortress — server MCP per WordPress (WordPress.org)',
+        cv_project_item2: 'Immens Forecast — forecasting per WooCommerce',
+        cv_project_item3: 'AI Command Center — orchestrazione agenti e prompt',
+        cv_project_item4: 'Studio Immens Quick Order — ordini rapidi WooCommerce',
+        cv_project_item5: 'ReceiptJet — ricevute e scontrini digitali',
+        cv_project_item6: 'Flash Products — import massivo prodotti',
+        cv_project_item7: 'CSS Classes — gestione classi per Gutenberg',
+        cv_project_item8: 'Documentazione plugin su GitHub Pages',
         // CV - competenze tecniche
-        cv_skill_php: 'PHP',
-        cv_skill_js: 'JavaScript',
-        cv_skill_html5: 'HTML5',
-        cv_skill_css_tailwind: 'CSS3/Tailwind',
-        cv_skill_wp_woo: 'WordPress/WooCommerce',
-        cv_skill_jquery: 'jQuery',
-        cv_skill_rest_api: 'REST API',
-        cv_skill_mysql: 'MySQL',
-        cv_skill_git_github: 'Git/GitHub',
-        cv_skill_docker: 'Docker',
-        cv_skill_ci_cd: 'CI/CD',
-        cv_skill_mcp_ai: 'Integrazioni AI & MCP',
-        cv_skill_ai_agents: 'Agenti AI',
-        cv_skill_rag: 'Sistemi RAG',
+        cv_skill_ai_agents: 'Agenti AI & tool calling',
+        cv_skill_mcp_ai: 'Server MCP',
+        cv_skill_llm_api: 'LLM API multi-provider',
+        cv_skill_rag: 'RAG & embeddings',
         cv_skill_prompt: 'Prompt Engineering',
-        cv_skill_llm_api: 'LLM API (multi-provider)',
-        cv_skill_forecasting: 'Forecasting & Analisi Predittiva',
+        cv_skill_n8n: 'n8n / Make',
+        cv_skill_php: 'PHP',
+        cv_skill_wp_woo: 'WordPress / WooCommerce',
+        cv_skill_rest_api: 'REST API',
+        cv_skill_mysql: 'MySQL / PostgreSQL',
+        cv_skill_js: 'JavaScript (ES6+)',
+        cv_skill_frontend: 'HTML5 / CSS3 / Tailwind',
+        cv_skill_docker: 'Docker',
+        cv_skill_git_github: 'Git / GitHub',
+        cv_skill_ci_cd: 'CI/CD',
+        cv_skill_linux: 'Linux (Ubuntu/Debian)',
+        cv_skill_nginx: 'Nginx / Apache',
+        cv_skill_python_basic: 'Python (basi)',
+        cv_skill_forecasting: 'Forecasting & serie temporali',
         cv_skill_caprover: 'Deploy & PaaS (CapRover)',
-        cv_skill_plugin_saas: 'Plugin SaaS & Licensing',
-        cv_skill_web_perf: 'Performance Web',
+        cv_skill_web_perf: 'Performance web',
         // CV - altre competenze
         cv_other_grafica_2d_3d: 'Grafica 2D/3D',
         cv_other_blender: 'Blender',
@@ -2479,7 +2510,7 @@ def rispondi(domanda):
         cv_other_canva: 'Canva'
       });
       Object.assign(T.en, {
-        doc_title: 'Mauro Arnone | Interactive CV',
+        doc_title: 'Mauro Arnone | AI Automation Specialist',
         nav_about: 'About',
         nav_wordpress: 'WordPress',
         nav_php: 'PHP',
@@ -2503,12 +2534,12 @@ def rispondi(domanda):
         menu_button_text: 'Menu',
         alt_logo: 'Logo',
         alt_profile_photo: 'Profile photo of Mauro Arnone',
-        hero_tagline: 'Web Developer • WordPress • PHP • JavaScript • AI & Automation',
+        hero_tagline: 'AI Automation Specialist • AI Agents • MCP • LLM Workflows',
         cta_contact: 'Contact me',
         cta_linkedin: 'LinkedIn',
         cta_github: 'GitHub',
         about_title: 'About',
-        about_intro: 'I am a web developer with experience in WordPress, PHP, JavaScript, and AI automations. I combine technical expertise and strategic vision to turn ideas into concrete, scalable, results‑oriented tools. This project, built with HTML, Tailwind, and GitHub Pages, showcases skills, experiences, and projects in a simple, modern, and impactful way, offering a clear, elegant, and immediate overview of my professional journey and capabilities.',
+        about_intro: 'I build end-to-end AI automations: agents with tool calling, MCP servers, RAG pipelines and n8n workflows that connect LLMs, APIs and real systems. My background is WordPress/PHP engineering, so I bring AI into production products instead of isolated demos. Founder of Studio Immens: AI plugins distributed on WordPress.org, with architecture, security and maintenance owned end to end.',
         skills_wordpress: 'WordPress',
         skills_photoshop: 'Photoshop',
         skills_canva: 'Canva',
@@ -2752,6 +2783,7 @@ def rispondi(domanda):
         projects_title: 'Experience & Projects',
         projects_studio_desc: 'Open source plugins and tools built for Studio Immens: WordPress, WooCommerce and AI automations.',
         proj_mcp_desc: 'MCP server built into WordPress: AI agents can query and manage the site in a safe, controlled way.',
+        proj_forecast_desc: 'Time-series forecasting for business: demand, KPIs and churn, with interactive dashboards.',
         proj_quick_order_desc: 'Fast ordering for WooCommerce: streamlined checkout and simplified order management, built for restaurants and local businesses.',
         proj_receiptjet_desc: 'Digital receipts integrated with WooCommerce: automatic email delivery and document management.',
         proj_ai_cc_desc: 'Control center for AI automations: orchestrate agents, prompts and flows directly from WordPress.',
@@ -2759,6 +2791,11 @@ def rispondi(domanda):
         proj_docs_desc: 'Complete technical documentation for the plugins: guides, changelogs and references published on GitHub Pages.',
         projects_cssclasses_desc: "Plugin published on wordpress.org to quickly create CSS classes and add them to WordPress editor blocks with one click and live preview.",
         projects_repo_link: 'Go to repo',
+        lang_label: 'Language',
+        gsap_demo_spin: 'Spin',
+        gsap_demo_bounce: 'Bounce',
+        woo_example_title: 'Checkout hook example',
+        woo_example_desc: 'Adding a custom field to checkout using WooCommerce filters.',
         skills_mcp_ai: 'AI & MCP Integrations',
         skills_caprover: 'Deploy & PaaS (CapRover)',
         skills_plugin_saas: 'SaaS Plugins & Licensing',
@@ -2779,27 +2816,28 @@ def rispondi(domanda):
         skills_ai_forecasting: 'Forecasting Models',
         skills_ai_predictive: 'Predictive Analytics & Scoring',
         skills_ai_automations: 'AI Automations (workflows)',
-        ai_title: '🤖 AI & Agents',
-        ai_agents_title: 'AI Agents & Orchestration',
-        ai_agents_desc: 'Autonomous agents with tool use and controlled actions: multi-step orchestration, MCP servers and workflow integration (MCP Fortress, AI Command Center).',
-        ai_rag_title: 'RAG Systems',
-        ai_rag_desc: 'Retrieval-augmented generation pipelines: document chunking, embeddings, vector search and answers grounded in reliable sources.',
-        ai_llm_title: 'LLMs & Prompt Engineering',
-        ai_llm_desc: 'Multi-provider API integration (OpenAI, Anthropic, DeepSeek, Gemini), prompt design, structured output and model fallbacks.',
-        ai_forecast_title: 'Forecasting & Predictive Analytics',
-        ai_forecast_desc: 'Time-series forecasting models applied to business: lead scoring, KPI, demand and churn prediction.',
-        ai_automation_title: 'End-to-end AI Automations',
-        ai_automation_desc: 'Agents for monitoring, updates and migrations in production: recurring tasks delegated to AI with reporting and human control on critical steps.',
-        ai_example_title: 'Example: AI agent with RAG context',
-        ai_example_desc: 'Essential agent loop: knowledge-base retrieval, context in the prompt and controlled tool calling.'
+        ai_title: 'AI & Automations',
+        ai_agents_title: 'AI agents & tool calling',
+        ai_agents_desc: 'Autonomous agents with tool use and controlled actions: multi-step orchestration, MCP servers and integration into real operational workflows (Immens MCP Fortress).',
+        ai_rag_title: 'RAG & embeddings',
+        ai_rag_desc: 'Retrieval-augmented generation pipelines: chunking, embeddings, vector search and answers grounded in reliable sources.',
+        ai_llm_title: 'LLM APIs & Prompt Engineering',
+        ai_llm_desc: 'Multi-provider integration (OpenAI, Anthropic, DeepSeek, Gemini), prompt design, structured output and model fallbacks.',
+        ai_forecast_title: 'Forecasting & time series',
+        ai_forecast_desc: 'Time-series forecasting applied to business: demand, KPIs and churn, with Chart.js dashboards (Immens Forecast).',
+        ai_automation_title: 'End-to-end n8n/Make workflows',
+        ai_automation_desc: 'Automations connecting LLMs, APIs and WordPress/WooCommerce: repetitive steps delegated, reporting and human control on critical points.',
+        ai_example_title: 'Example: agent loop with RAG context (pseudocode)',
+        ai_example_desc: 'Knowledge-base retrieval, context in the prompt and controlled tool calling with audit logging.'
       });
       // Extension: CV mode localization keys (EN)
       Object.assign(T.en, {
         cv_button_text: 'CV Mode (PDF)',
         aria_cv_toggle: 'Toggle CV mode',
         cv_title: 'Curriculum Vitae',
-        cv_role: 'Web Developer — WordPress, PHP, JavaScript, AI & Automation',
+        cv_role: 'AI Automation Specialist — AI Agents, MCP and LLM Workflows',
         cv_contacts_title: 'Contacts',
+        cv_location: 'Italy — Open to remote',
         cv_email_label: 'Email',
         cv_linkedin_label: 'LinkedIn',
         cv_github_label: 'GitHub',
@@ -2812,7 +2850,7 @@ def rispondi(domanda):
         cv_soft_item2: 'Collaboration',
         cv_soft_item3: 'Fast Learning',
         cv_intro_title: 'About',
-        cv_intro_text: 'Web developer focused on WordPress, PHP, JavaScript and AI automations. I combine technical skills and user‑experience care to deliver scalable, results‑oriented solutions.',
+        cv_intro_text: 'AI Automation Specialist with a WordPress/PHP engineering background. I design agents, MCP servers, RAG pipelines and LLM workflows, owning architecture, deployment and security through to production.',
         cv_skills_title: 'Technical Skills',
         cv_projects_title: 'Relevant Projects',
         cv_education_title: 'Education',
@@ -2838,34 +2876,36 @@ def rispondi(domanda):
         cv_ed_item3: 'Intensive courses: C++, OOP, Python, PHP, JavaScript, jQuery, WordPress (Udemy/YouTube)',
         cv_ed_item4: 'Self‑learning: web best‑practices, security, performance, UX',
         // CV - projects
-        cv_project_item1: 'MCP Fortress plugin for WordPress (AI)',
-        cv_project_item2: '“Quick Order” plugin for WooCommerce',
-        cv_project_item3: '“ReceiptJet” plugin — digital receipts',
-        cv_project_item4: '“AI Command Center” plugin for WordPress',
-        cv_project_item5: '“Flash Products” importer plugin for WooCommerce',
-        cv_project_item6: 'WordPress CSS classes plugin',
-        cv_project_item7: 'Plugin documentation on GitHub Pages',
+        cv_project_item1: 'Immens MCP Fortress — MCP server for WordPress (WordPress.org)',
+        cv_project_item2: 'Immens Forecast — forecasting for WooCommerce',
+        cv_project_item3: 'AI Command Center — agent and prompt orchestration',
+        cv_project_item4: 'Studio Immens Quick Order — fast WooCommerce orders',
+        cv_project_item5: 'ReceiptJet — digital receipts',
+        cv_project_item6: 'Flash Products — bulk product import',
+        cv_project_item7: 'CSS Classes — Gutenberg class management',
+        cv_project_item8: 'Plugin documentation on GitHub Pages',
         // CV - technical skills
-        cv_skill_php: 'PHP',
-        cv_skill_js: 'JavaScript',
-        cv_skill_html5: 'HTML5',
-        cv_skill_css_tailwind: 'CSS3/Tailwind',
-        cv_skill_wp_woo: 'WordPress/WooCommerce',
-        cv_skill_jquery: 'jQuery',
-        cv_skill_rest_api: 'REST APIs',
-        cv_skill_mysql: 'MySQL',
-        cv_skill_git_github: 'Git/GitHub',
-        cv_skill_docker: 'Docker',
-        cv_skill_ci_cd: 'CI/CD',
-        cv_skill_mcp_ai: 'AI & MCP Integrations',
-        cv_skill_ai_agents: 'AI Agents',
-        cv_skill_rag: 'RAG Systems',
+        cv_skill_ai_agents: 'AI agents & tool calling',
+        cv_skill_mcp_ai: 'MCP servers',
+        cv_skill_llm_api: 'Multi-provider LLM APIs',
+        cv_skill_rag: 'RAG & embeddings',
         cv_skill_prompt: 'Prompt Engineering',
-        cv_skill_llm_api: 'LLM APIs (multi-provider)',
-        cv_skill_forecasting: 'Forecasting & Predictive Analytics',
+        cv_skill_n8n: 'n8n / Make',
+        cv_skill_php: 'PHP',
+        cv_skill_wp_woo: 'WordPress / WooCommerce',
+        cv_skill_rest_api: 'REST APIs',
+        cv_skill_mysql: 'MySQL / PostgreSQL',
+        cv_skill_js: 'JavaScript (ES6+)',
+        cv_skill_frontend: 'HTML5 / CSS3 / Tailwind',
+        cv_skill_docker: 'Docker',
+        cv_skill_git_github: 'Git / GitHub',
+        cv_skill_ci_cd: 'CI/CD',
+        cv_skill_linux: 'Linux (Ubuntu/Debian)',
+        cv_skill_nginx: 'Nginx / Apache',
+        cv_skill_python_basic: 'Python (basic)',
+        cv_skill_forecasting: 'Forecasting & time series',
         cv_skill_caprover: 'Deploy & PaaS (CapRover)',
-        cv_skill_plugin_saas: 'SaaS Plugins & Licensing',
-        cv_skill_web_perf: 'Web Performance',
+        cv_skill_web_perf: 'Web performance',
         // CV - other skills
         cv_other_grafica_2d_3d: '2D/3D Graphics',
         cv_other_blender: 'Blender',
@@ -4949,8 +4989,22 @@ def rispondi(domanda):
       });
       var downloadBtn = document.getElementById('cv-download-btn');
       if (downloadBtn) downloadBtn.addEventListener('click', function(){
-        if (!sheet) return;
-        try { downloadPdfDirect(sheet); } catch(e) { console.error('Download PDF diretto fallito:', e); }
+        var lang = (document.documentElement.getAttribute('lang') || 'it').toLowerCase().indexOf('en') === 0 ? 'EN' : 'IT';
+        var url = 'cv/Mauro-Arnone-CV-' + lang + '.pdf';
+        fetch(url, { method: 'HEAD' }).then(function(r){
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'Mauro-Arnone-CV-' + lang + '.pdf';
+          a.rel = 'noopener';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+        }).catch(function(err){
+          console.warn('PDF statico non disponibile, fallback su stampa:', err);
+          if (!sheet) { window.print(); return; }
+          try { downloadPdfDirect(sheet); } catch(e) { console.error('Download PDF fallito:', e); window.print(); }
+        });
       });
       if (exitBtn) exitBtn.addEventListener('click', exitCvMode);
     });
